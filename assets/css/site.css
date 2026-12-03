@@ -359,3 +359,14 @@ p { margin: 0 0 1em; }
 @media print {
   .site-header, .site-footer, .menu, .gurt { display: none; }
 }
+
+/* Fenster fuer TikTok-Shop-Links am Computer (assets/shop.js) */
+.shop-dialog {
+  border: 0; border-radius: 10px; padding: 28px 28px 24px; width: calc(100% - 32px); max-width: 380px;
+  text-align: center; color: var(--ink); background: var(--paper); box-shadow: 0 20px 60px rgba(43, 29, 43, .28);
+}
+.shop-dialog::backdrop { background: rgba(43, 29, 43, .55); }
+.shop-dialog h2 { font-size: 22px; line-height: 1.25; margin: 0; }
+.shop-dialog img { display: block; width: 220px; height: 220px; margin: 18px auto; padding: 6px; background: #fff; border: 1px solid var(--line); border-radius: 6px; }
+.shop-dialog p { font-size: 15px; line-height: 1.5; margin: 0 0 18px; }
+.shop-dialog-actions { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
