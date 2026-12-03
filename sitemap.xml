@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://vorprobe.de/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://vorprobe.de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vorprobe.de/en/"/>
+  </url>
+  <url>
+    <loc>https://vorprobe.de/en/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://vorprobe.de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vorprobe.de/en/"/>
+  </url>
+  <url>
+    <loc>https://vorprobe.de/produkte.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://vorprobe.de/produkte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vorprobe.de/en/products.html"/>
+  </url>
+  <url>
+    <loc>https://vorprobe.de/en/products.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://vorprobe.de/produkte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vorprobe.de/en/products.html"/>
+  </url>
+  <url>
+    <loc>https://vorprobe.de/ueber-uns.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://vorprobe.de/ueber-uns.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vorprobe.de/en/about.html"/>
+  </url>
+  <url>
+    <loc>https://vorprobe.de/en/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://vorprobe.de/ueber-uns.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vorprobe.de/en/about.html"/>
+  </url>
+  <url>
+    <loc>https://vorprobe.de/kontakt.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://vorprobe.de/kontakt.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vorprobe.de/en/contact.html"/>
+  </url>
+  <url>
+    <loc>https://vorprobe.de/en/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://vorprobe.de/kontakt.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vorprobe.de/en/contact.html"/>
+  </url>
+  <url>
+    <loc>https://vorprobe.de/impressum.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://vorprobe.de/impressum.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vorprobe.de/en/legal-notice.html"/>
+  </url>
+  <url>
+    <loc>https://vorprobe.de/en/legal-notice.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://vorprobe.de/impressum.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vorprobe.de/en/legal-notice.html"/>
+  </url>
+  <url>
+    <loc>https://vorprobe.de/datenschutz.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://vorprobe.de/datenschutz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vorprobe.de/en/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://vorprobe.de/en/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://vorprobe.de/datenschutz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vorprobe.de/en/privacy.html"/>
+  </url>
+</urlset>
