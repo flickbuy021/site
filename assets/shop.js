@@ -15,9 +15,14 @@
     body: "Im Browser am Computer zeigt TikTok keine Shops an. Scannen Sie den QR-Code mit dem Handy – dann öffnet sich der FBbag-Shop direkt in der TikTok-App.",
     copy: "Link kopieren", copied: "Link kopiert", close: "Schließen", alt: "QR-Code zum FBbag-Shop auf TikTok"
   };
-  var qr = new URL("img/tiktok-shop-qr.svg", me && me.src ? me.src : location.href).href;
+  var qr = new URL("img/tiktok-shop-qr.svg", me && me.src ? me.src.split("?")[0] : location.href).href;
   var dlg, href = "";
   function build() {
+    if (!document.getElementById("shop-dialog-css")) {
+      var st = document.createElement("style"); st.id = "shop-dialog-css";
+      st.textContent = ".shop-dialog{border:0;border-radius:10px;padding:28px 28px 24px;width:calc(100% - 32px);max-width:380px;text-align:center;color:#2b1d2b;background:#fff;box-shadow:0 20px 60px rgba(43,29,43,.28);font:inherit}.shop-dialog::backdrop{background:rgba(43,29,43,.55)}.shop-dialog h2{font-size:22px;line-height:1.25;margin:0}.shop-dialog img{display:block;width:220px;height:220px;margin:18px auto;padding:6px;background:#fff;border:1px solid #e6d8d6;border-radius:6px}.shop-dialog p{font-size:15px;line-height:1.5;margin:0 0 18px}.shop-dialog-actions{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}";
+      document.head.appendChild(st);
+    }
     dlg = document.createElement("dialog");
     dlg.className = "shop-dialog";
     dlg.setAttribute("aria-labelledby", "shop-dialog-title");
